@@ -549,11 +549,13 @@ its own. Review before you accept—it's fast, which is exactly why it's worth r
 2. **You'll be asked to enable some APIs. Say yes.** Then the Colab Enterprise home page shows
    *another* **Enable APIs** button at the top. Click that too. Two prompts is expected—it isn't
    an error and you haven't done anything wrong.
-3. **My Notebooks** → **Import** → source **URL**, and paste this:
+3. **My Notebooks** → **Import** → set the source to **Cloud Storage**, and paste this path:
 
    ```
-   https://raw.githubusercontent.com/haggman/A4I2026-challenge-2-food-equity/main/notebooks/c2_01_load_explore.ipynb
+   gs://class-demo/a4i-2026/notebooks/challenge-2-food-equity/c2_01_load_explore.ipynb
    ```
+
+   *(If the Cloud Storage option is missing or rejects the path, open https://storage.googleapis.com/class-demo/a4i-2026/notebooks/challenge-2-food-equity/c2_01_load_explore.ipynb in a browser tab to download the notebook, then use* ***Import → Upload****. The same file is in this repo at `notebooks/c2_01_load_explore.ipynb`.)*
 
    *(If your team modifies the notebook later, get your own copy's raw URL by opening the file
    on GitHub and clicking **Raw**.)*
